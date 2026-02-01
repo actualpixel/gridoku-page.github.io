@@ -3,114 +3,215 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy - Gridoku</title>
+  <title>Privacy Policy • Gridoku</title>
   <meta name="description" content="Privacy Policy for Gridoku Sudoku App by Actual Pixel." />
+
   <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-      line-height: 1.6;
-      color: #1f1f1f;
-      background-color: #ffffff;
-      margin: 0;
-      padding: 0;
+    :root {
+      --bg-gradient: linear-gradient(135deg, #667eea, #764ba2);
+      --card-bg: #ffffff;
+      --text-primary: #1f2937;
+      --text-secondary: #4b5563;
+      --accent: #6366f1;
+      --radius: 16px;
     }
-    .container {
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg-gradient);
+      color: var(--text-primary);
+      line-height: 1.7;
+    }
+
+    .wrapper {
+      padding: 48px 16px;
+    }
+
+    .card {
       max-width: 900px;
       margin: 0 auto;
-      padding: 24px;
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      padding: 40px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
     }
-    h1 {
-      font-size: 32px;
-      margin-bottom: 8px;
+
+    header {
+      margin-bottom: 40px;
     }
+
+    header h1 {
+      font-size: 36px;
+      margin: 0 0 8px;
+      letter-spacing: -0.5px;
+    }
+
+    header p {
+      color: var(--text-secondary);
+      margin: 0;
+      font-size: 15px;
+    }
+
+    section {
+      margin-bottom: 36px;
+    }
+
     h2 {
       font-size: 22px;
-      margin-top: 32px;
-      margin-bottom: 8px;
+      margin-bottom: 12px;
+      color: var(--accent);
     }
-    p, li {
+
+    p {
+      margin: 0 0 12px;
       font-size: 16px;
     }
+
     ul {
       padding-left: 20px;
+      margin: 12px 0;
     }
-    .meta {
-      color: #555;
-      font-size: 14px;
-      margin-bottom: 24px;
+
+    li {
+      margin-bottom: 6px;
     }
+
+    .highlight {
+      background: #eef2ff;
+      padding: 16px;
+      border-radius: 12px;
+      margin-top: 12px;
+    }
+
     footer {
       margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid #e5e7eb;
       font-size: 14px;
-      color: #555;
+      color: var(--text-secondary);
+      text-align: center;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 24px;
+      }
+
+      header h1 {
+        font-size: 28px;
+      }
     }
   </style>
 </head>
+
 <body>
-  <div class="container">
-    <h1>Privacy Policy</h1>
-    <p class="meta">Last updated: 01 February 2026</p>
+  <div class="wrapper">
+    <div class="card">
 
-    <p>
-      Gridoku ("the App") is a Sudoku puzzle game developed by <strong>Actual Pixel</strong>.
-      The app is designed to work completely offline. We respect your privacy and are committed
-      to protecting it.
-    </p>
+      <header>
+        <h1>Privacy Policy</h1>
+        <p>Last updated: 01 February 2026</p>
+      </header>
 
-    <h2>1. Information We Collect</h2>
-    <p><strong>Gridoku does not collect any personal information.</strong></p>
-    <ul>
-      <li>No user registration or login is required</li>
-      <li>No names, email addresses, phone numbers, or identifiers are collected</li>
-      <li>No usage analytics or behavior tracking</li>
-      <li>No access to location, contacts, camera, microphone, or device storage</li>
-      <li>No cookies or tracking technologies</li>
-    </ul>
-    <p>
-      All gameplay data (such as puzzle progress or settings) is stored locally on the user's
-      device only.
-    </p>
+      <section>
+        <p>
+          <strong>Gridoku</strong> is a Sudoku puzzle game developed by
+          <strong>Actual Pixel</strong>. The app is designed to work completely
+          offline. We respect your privacy and are committed to protecting it.
+        </p>
+      </section>
 
-    <h2>2. Offline Usage</h2>
-    <p>
-      Gridoku works entirely offline. No internet connection is required to play the game.
-      The app does not transmit any data to external servers.
-    </p>
+      <section>
+        <h2>1. Information We Collect</h2>
+        <div class="highlight">
+          <p><strong>Gridoku does not collect any personal information.</strong></p>
+        </div>
+        <ul>
+          <li>No user registration or login</li>
+          <li>No names, emails, phone numbers, or identifiers</li>
+          <li>No analytics or behavioral tracking</li>
+          <li>No access to location, contacts, camera, or microphone</li>
+          <li>No cookies or tracking technologies</li>
+        </ul>
+        <p>
+          All gameplay data (such as puzzle progress and preferences) is stored
+          locally on your device.
+        </p>
+      </section>
 
-    <h2>3. Third-Party Services</h2>
-    <p>
-      Gridoku does not use any third-party services or SDKs that collect or process user data,
-      including advertising, analytics, crash reporting, or social media integrations.
-    </p>
+      <section>
+        <h2>2. Offline Usage</h2>
+        <p>
+          Gridoku works entirely offline. No internet connection is required,
+          and no data is transmitted to external servers.
+        </p>
+      </section>
 
-    <h2>4. Children’s Privacy</h2>
-    <p>
-      Gridoku does not knowingly collect any personal data from children under the age of 13.
-      Since no personal information is collected, the app is safe for users of all ages.
-    </p>
+      <section>
+        <h2>3. Third-Party Services</h2>
+        <p>
+          Gridoku does not use any third-party services or SDKs that collect or
+          process user data, including advertising, analytics, crash reporting,
+          or social media integrations.
+        </p>
+      </section>
 
-    <h2>5. Data Security</h2>
-    <p>
-      Because Gridoku does not collect, store, or transmit personal data, there is no risk of
-      personal data exposure or misuse. All app data remains on the user’s device.
-    </p>
+      <section>
+        <h2>4. Children’s Privacy</h2>
+        <p>
+          Gridoku does not knowingly collect personal data from children under
+          the age of 13. Since no data is collected at all, the app is safe for
+          users of all ages.
+        </p>
+      </section>
 
-    <h2>6. Changes to This Privacy Policy</h2>
-    <p>
-      If Gridoku introduces features that require data collection (such as ads, analytics,
-      or online services), this Privacy Policy will be updated accordingly before those
-      features are released.
-    </p>
+      <section>
+        <h2>5. Data Security</h2>
+        <p>
+          Because Gridoku does not collect or transmit personal data, there is
+          no risk of personal data exposure or misuse. All app data remains on
+          the user’s device.
+        </p>
+      </section>
 
-    <h2>7. Contact Information</h2>
-    <p>
-      Developer: <strong>Actual Pixel</strong><br />
-      Email: <a href="mailto:info@actualpixel.in">info@actualpixel.in</a>
-    </p>
+      <section>
+        <h2>6. Changes to This Policy</h2>
+        <p>
+          If Gridoku introduces features that require data collection (such as
+          ads, analytics, or online services), this Privacy Policy will be
+          updated accordingly before release.
+        </p>
+      </section>
 
-    <footer>
-      © 2026 Actual Pixel. All rights reserved.
-    </footer>
+      <section>
+        <h2>7. Contact Information</h2>
+        <p>
+          Developer: <strong>Actual Pixel</strong><br />
+          Email:
+          <a href="mailto:info@actualpixel.in">info@actualpixel.in</a>
+        </p>
+      </section>
+
+      <footer>
+        © 2026 Actual Pixel. All rights reserved.
+      </footer>
+
+    </div>
   </div>
 </body>
 </html>
